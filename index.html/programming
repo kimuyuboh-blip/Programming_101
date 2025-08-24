@@ -1,0 +1,41 @@
+<!Doctype html>
+<html>
+<head>
+    <title>Programming_101</title> 
+    </head> 
+<body>
+    <h1>Programming</h1>  
+    <p> I Love </br>
+    <strong>Programming. </strong>
+    </br> I'm learning to code in HTML.
+    </br> I want to be a web developer.
+    </br> 
+    </br> <i>The future is bright.</i>
+    </p>
+    <h2>Course Details</h2></head>
+    <h3>List of Languages Being Learnt</h3>
+    <ol>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>SQL</li>
+    </ol>
+
+    <h3>List of Tools Required</h3>
+    <ul>
+        <li>Visual Studio Code</li>
+        <li>GitHub</li>
+        <li>Edge</li>
+        <li>Git</li>
+</body>  
+
+<br><a href="https://github.com/Chacha-A-Chacha/IYF-weekend_academy/blob/main/season-9/course_outline.md">
+   <button>Course Outline</button> </a>
+</br>
+<a href="https://github.com/Chacha-A-Chacha/IYF-weekend_academy/blob/main/season-9/course_outline.md">
+    Press me for an intro. </a>
+
+<br><img src="/Images/12.jpg" alt="Picture of coding" width="300" height="300"></br>
+   
+</html>
